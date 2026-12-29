@@ -18,7 +18,7 @@ database starts clean.
 Downloads are in Releases — programs only, no source code:
 - qualitygauge-windows-distribution.zip — Windows 7 SP1, 10, or 11, .NET Framework 4.8
 - qualitygauge-distribution.zip — Linux, Gambas 3 runtime
-- qualitygauge-manual.pdf — full instruction manual, 36 pages (also in both zips)
+- qualitygauge-manual.pdf — full instruction manual, 38 pages (also in both zips)
 
 Extract the zip to a real folder first. Print a test label sheet on
 plain paper and hold it over your label sheet before printing on labels.
